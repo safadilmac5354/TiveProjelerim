@@ -1,0 +1,335 @@
+******************************************************************************
+                  TI ARM Linker PC v20.2.7                     
+******************************************************************************
+>> Linked Tue Dec  1 14:15:01 2026
+
+OUTPUT FILE NAME:   <odev_4.out>
+ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 00000e61
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  FLASH                 00000000   00040000  000011d2  0003ee2e  R  X
+  SRAM                  20000000   00008000  00000482  00007b7e  RW X
+
+
+SEGMENT ALLOCATION MAP
+
+run origin  load origin   length   init length attrs members
+----------  ----------- ---------- ----------- ----- -------
+00000000    00000000    000011d8   000011d8    r-x
+  00000000    00000000    0000026c   0000026c    r-- .intvecs
+  0000026c    0000026c    00000d7e   00000d7e    r-x .text
+  00000fec    00000fec    000001b0   000001b0    r-- .const
+  000011a0    000011a0    00000038   00000038    r-- .cinit
+20000000    20000000    00000486   00000000    rw-
+  20000000    20000000    0000026c   00000000    rw- .vtable
+  20000270    20000270    00000200   00000000    rw- .stack
+  20000470    20000470    00000016   00000000    rw- .data
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.intvecs   0    00000000    0000026c     
+                  00000000    0000026c     tm4c123gh6pm_startup_ccs.obj (.intvecs)
+
+.text      0    0000026c    00000d7e     
+                  0000026c    000004ec     main.obj (.text)
+                  00000758    0000016c     driverlib.lib : gpio.obj (.text:GPIOPadConfigSet)
+                  000008c4    00000118                   : sysctl.obj (.text:SysCtlClockGet)
+                  000009dc    000000f4                   : sysctl.obj (.text:SysCtlClockSet)
+                  00000ad0    0000009c     rtsv7M4_T_le_v4SPD16_eabi.lib : memcpy_t2.asm.obj (.text)
+                  00000b6c    00000068     driverlib.lib : interrupt.obj (.text:IntEnable)
+                  00000bd4    00000068     rtsv7M4_T_le_v4SPD16_eabi.lib : copy_decompress_lzss.c.obj (.text:decompress:lzss:__TI_decompress_lzss)
+                  00000c3c    00000060     driverlib.lib : timer.obj (.text:TimerConfigure)
+                  00000c9c    0000004c                   : gpio.obj (.text:GPIOPinConfigure)
+                  00000ce8    0000004c                   : timer.obj (.text:_TimerIntNumberGet)
+                  00000d34    00000046                   : uart.obj (.text:UARTConfigSetExpClk)
+                  00000d7a    00000002     --HOLE-- [fill = 0]
+                  00000d7c    00000044     rtsv7M4_T_le_v4SPD16_eabi.lib : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit:__TI_auto_init_nobinit_nopinit)
+                  00000dc0    00000038     driverlib.lib : sysctl.obj (.text:SysCtlPeripheralReady)
+                  00000df8    00000034                   : interrupt.obj (.text:IntRegister)
+                  00000e2c    00000034                   : sysctl.obj (.text:SysCtlPeripheralEnable)
+                  00000e60    00000034     rtsv7M4_T_le_v4SPD16_eabi.lib : boot_cortex_m.c.obj (.text:_c_int00_noargs:_c_int00_noargs)
+                  00000e94    0000002c     driverlib.lib : gpio.obj (.text:GPIODirModeSet)
+                  00000ec0    00000020                   : uart.obj (.text:UARTDisable)
+                  00000ee0    0000001c     rtsv7M4_T_le_v4SPD16_eabi.lib : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset:__TI_zero_init_nomemset)
+                  00000efc    0000001a     driverlib.lib : gpio.obj (.text:GPIOPinTypeGPIOOutput)
+                  00000f16    00000018                   : timer.obj (.text:TimerIntRegister)
+                  00000f2e    00000016                   : gpio.obj (.text:GPIOPinTypeUART)
+                  00000f44    00000014                   : uart.obj (.text:UARTEnable)
+                  00000f58    00000012                   : timer.obj (.text:TimerLoadSet)
+                  00000f6a    00000010                   : interrupt.obj (.text:IntMasterEnable)
+                  00000f7a    0000000e                   : timer.obj (.text:TimerEnable)
+                  00000f88    0000000e                   : uart.obj (.text:UARTCharGetNonBlocking)
+                  00000f96    0000000e                   : uart.obj (.text:UARTCharsAvail)
+                  00000fa4    0000000e     rtsv7M4_T_le_v4SPD16_eabi.lib : copy_decompress_none.c.obj (.text:decompress:none:__TI_decompress_none)
+                  00000fb2    0000000c     driverlib.lib : cpu.obj (.text:CPUcpsie)
+                  00000fbe    0000000c     tm4c123gh6pm_startup_ccs.obj (.text)
+                  00000fca    00000008     driverlib.lib : timer.obj (.text:TimerIntEnable)
+                  00000fd2    00000006                   : gpio.obj (.text:GPIOPinWrite)
+                  00000fd8    00000006                   : sysctl.obj (.text:SysCtlDelay)
+                  00000fde    00000004                   : timer.obj (.text:TimerIntClear)
+                  00000fe2    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : pre_init.c.obj (.text:_system_pre_init)
+                  00000fe6    00000004                                   : exit.c.obj (.text:abort:abort)
+
+.const     0    00000fec    000001b0     
+                  00000fec    00000090     driverlib.lib : gpio.obj (.const:g_pui32GPIOBaseAddrs)
+                  0000107c    0000006c                   : sysctl.obj (.const:g_pui32Xtals)
+                  000010e8    00000060                   : timer.obj (.const:g_ppui32TimerIntMap)
+                  00001148    00000040                   : timer.obj (.const:g_ppui32TimerIntMapSnowflake)
+                  00001188    00000014                   : interrupt.obj (.const:g_pui32EnRegs)
+
+.cinit     0    000011a0    00000038     
+                  000011a0    0000000e     (.cinit..data.load) [load image, compression = lzss]
+                  000011ae    00000002     --HOLE-- [fill = 0]
+                  000011b0    0000000c     (__TI_handler_table)
+                  000011bc    00000004     --HOLE-- [fill = 0]
+                  000011c0    00000008     (.cinit..vtable.load) [load image, compression = zero_init]
+                  000011c8    00000010     (__TI_cinit_table)
+
+.init_array 
+*          0    00000000    00000000     UNINITIALIZED
+
+.vtable    0    20000000    0000026c     UNINITIALIZED
+                  20000000    0000026c     driverlib.lib : interrupt.obj (.vtable)
+
+.data      0    20000470    00000016     UNINITIALIZED
+                  20000470    00000011     main.obj (.data:ust_satir_metin)
+                  20000481    00000005     main.obj (.data)
+
+.stack     0    20000270    00000200     UNINITIALIZED
+                  20000270    00000004     rtsv7M4_T_le_v4SPD16_eabi.lib : boot_cortex_m.c.obj (.stack)
+                  20000274    000001fc     --HOLE--
+
+__llvm_prf_cnts 
+*          0    20000000    00000000     UNINITIALIZED
+
+MODULE SUMMARY
+
+       Module                         code   ro data   rw data
+       ------                         ----   -------   -------
+    .\
+       main.obj                       1260   0         22     
+       tm4c123gh6pm_startup_ccs.obj   12     620       0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         1272   620       22     
+                                                              
+    C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug/driverlib.lib
+       interrupt.obj                  172    20        620    
+       sysctl.obj                     638    108       0      
+       gpio.obj                       538    144       0      
+       timer.obj                      240    160       0      
+       uart.obj                       150    0         0      
+       cpu.obj                        12     0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         1750   432       620    
+                                                              
+    C:\ti\ccs1281\ccs\tools\compiler\ti-cgt-arm_20.2.7.LTS\lib\rtsv7M4_T_le_v4SPD16_eabi.lib
+       memcpy_t2.asm.obj              156    0         0      
+       copy_decompress_lzss.c.obj     104    0         0      
+       autoinit.c.obj                 68     0         0      
+       boot_cortex_m.c.obj            52     0         0      
+       copy_zero_init.c.obj           28     0         0      
+       copy_decompress_none.c.obj     14     0         0      
+       exit.c.obj                     4      0         0      
+       pre_init.c.obj                 4      0         0      
+    +--+------------------------------+------+---------+---------+
+       Total:                         430    0         0      
+                                                              
+       Stack:                         0      0         512    
+       Linker Generated:              0      50        0      
+    +--+------------------------------+------+---------+---------+
+       Grand Total:                   3452   1102      1154   
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 000011c8 records: 2, size/record: 8, table size: 16
+	.data: load addr=000011a0, load size=0000000e bytes, run addr=20000470, run size=00000016 bytes, compression=lzss
+	.vtable: load addr=000011c0, load size=00000008 bytes, run addr=20000000, run size=0000026c bytes, compression=zero_init
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 000011b0 records: 3, size/record: 4, table size: 12
+	index: 0, handler: __TI_zero_init
+	index: 1, handler: __TI_decompress_lzss
+	index: 2, handler: __TI_decompress_none
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address   name                          
+-------   ----                          
+00000fe7  C$$EXIT                       
+00000fb3  CPUcpsie                      
+00000e95  GPIODirModeSet                
+00000759  GPIOPadConfigSet              
+00000c9d  GPIOPinConfigure              
+00000efd  GPIOPinTypeGPIOOutput         
+00000f2f  GPIOPinTypeUART               
+00000fd3  GPIOPinWrite                  
+00000b6d  IntEnable                     
+00000f6b  IntMasterEnable               
+00000df9  IntRegister                   
+00000329  LCD_Baslat                    
+00000381  LCD_Git                       
+000002fd  LCD_Karakter                  
+000002d1  LCD_Komut                     
+00000289  LCD_Yarim                     
+000003af  LCD_Yazi                      
+00000fbf  ResetISR                      
+000004b1  Saati_LCD_Yaz                 
+000008c5  SysCtlClockGet                
+000009dd  SysCtlClockSet                
+00000fd9  SysCtlDelay                   
+00000e2d  SysCtlPeripheralEnable        
+00000dc1  SysCtlPeripheralReady         
+000003cb  Timer0A_ISR                   
+00000463  Timer0_Baslat                 
+00000c3d  TimerConfigure                
+00000f7b  TimerEnable                   
+00000fdf  TimerIntClear                 
+00000fcb  TimerIntEnable                
+00000f17  TimerIntRegister              
+00000f59  TimerLoadSet                  
+0000041f  UART0_Baslat                  
+00000f89  UARTCharGetNonBlocking        
+00000f97  UARTCharsAvail                
+00000d35  UARTConfigSetExpClk           
+00000ec1  UARTDisable                   
+00000f45  UARTEnable                    
+00000541  Ust_Satiri_LCD_Yaz            
+20000470  __STACK_END                   
+00000200  __STACK_SIZE                  
+20000470  __STACK_TOP                   
+000011c8  __TI_CINIT_Base               
+000011d8  __TI_CINIT_Limit              
+000011b0  __TI_Handler_Table_Base       
+000011bc  __TI_Handler_Table_Limit      
+00000d7d  __TI_auto_init_nobinit_nopinit
+00000bd5  __TI_decompress_lzss          
+00000fa5  __TI_decompress_none          
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+00000000  __TI_static_base__            
+00000ee1  __TI_zero_init_nomemset       
+00000ad1  __aeabi_memcpy                
+00000ad1  __aeabi_memcpy4               
+00000ad1  __aeabi_memcpy8               
+ffffffff  __binit__                     
+ffffffff  __c_args__                    
+UNDEFED   __mpu_init                    
+20000270  __stack                       
+20000000  __start___llvm_prf_cnts       
+20000000  __stop___llvm_prf_cnts        
+00000e61  _c_int00_noargs               
+UNDEFED   _system_post_cinit            
+00000fe3  _system_pre_init              
+00000fe7  abort                         
+0000026d  bekle_ms                      
+ffffffff  binit                         
+20000482  dakika                        
+20000484  ekran_guncelle                
+20000000  g_pfnRAMVectors               
+00000000  g_pfnVectors                  
+00000569  main                          
+00000ad1  memcpy                        
+20000481  saat                          
+20000483  saniye                        
+20000485  ust_satir_guncelle            
+20000470  ust_satir_metin               
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address   name                          
+-------   ----                          
+00000000  __TI_static_base__            
+00000000  g_pfnVectors                  
+00000200  __STACK_SIZE                  
+0000026d  bekle_ms                      
+00000289  LCD_Yarim                     
+000002d1  LCD_Komut                     
+000002fd  LCD_Karakter                  
+00000329  LCD_Baslat                    
+00000381  LCD_Git                       
+000003af  LCD_Yazi                      
+000003cb  Timer0A_ISR                   
+0000041f  UART0_Baslat                  
+00000463  Timer0_Baslat                 
+000004b1  Saati_LCD_Yaz                 
+00000541  Ust_Satiri_LCD_Yaz            
+00000569  main                          
+00000759  GPIOPadConfigSet              
+000008c5  SysCtlClockGet                
+000009dd  SysCtlClockSet                
+00000ad1  __aeabi_memcpy                
+00000ad1  __aeabi_memcpy4               
+00000ad1  __aeabi_memcpy8               
+00000ad1  memcpy                        
+00000b6d  IntEnable                     
+00000bd5  __TI_decompress_lzss          
+00000c3d  TimerConfigure                
+00000c9d  GPIOPinConfigure              
+00000d35  UARTConfigSetExpClk           
+00000d7d  __TI_auto_init_nobinit_nopinit
+00000dc1  SysCtlPeripheralReady         
+00000df9  IntRegister                   
+00000e2d  SysCtlPeripheralEnable        
+00000e61  _c_int00_noargs               
+00000e95  GPIODirModeSet                
+00000ec1  UARTDisable                   
+00000ee1  __TI_zero_init_nomemset       
+00000efd  GPIOPinTypeGPIOOutput         
+00000f17  TimerIntRegister              
+00000f2f  GPIOPinTypeUART               
+00000f45  UARTEnable                    
+00000f59  TimerLoadSet                  
+00000f6b  IntMasterEnable               
+00000f7b  TimerEnable                   
+00000f89  UARTCharGetNonBlocking        
+00000f97  UARTCharsAvail                
+00000fa5  __TI_decompress_none          
+00000fb3  CPUcpsie                      
+00000fbf  ResetISR                      
+00000fcb  TimerIntEnable                
+00000fd3  GPIOPinWrite                  
+00000fd9  SysCtlDelay                   
+00000fdf  TimerIntClear                 
+00000fe3  _system_pre_init              
+00000fe7  C$$EXIT                       
+00000fe7  abort                         
+000011b0  __TI_Handler_Table_Base       
+000011bc  __TI_Handler_Table_Limit      
+000011c8  __TI_CINIT_Base               
+000011d8  __TI_CINIT_Limit              
+20000000  __start___llvm_prf_cnts       
+20000000  __stop___llvm_prf_cnts        
+20000000  g_pfnRAMVectors               
+20000270  __stack                       
+20000470  __STACK_END                   
+20000470  __STACK_TOP                   
+20000470  ust_satir_metin               
+20000481  saat                          
+20000482  dakika                        
+20000483  saniye                        
+20000484  ekran_guncelle                
+20000485  ust_satir_guncelle            
+ffffffff  __TI_pprof_out_hndl           
+ffffffff  __TI_prof_data_size           
+ffffffff  __TI_prof_data_start          
+ffffffff  __binit__                     
+ffffffff  __c_args__                    
+ffffffff  binit                         
+UNDEFED   __mpu_init                    
+UNDEFED   _system_post_cinit            
+
+[79 symbols]
