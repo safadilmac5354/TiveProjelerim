@@ -1,0 +1,7 @@
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\obj\Debug\Odev_4.csprojResolveAssemblyReference.cache
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\obj\Debug\Odev_4.csproj.GenerateResource.Cache
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\obj\Debug\Odev_4.MainForm.resources
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\bin\Debug\Odev_4.exe
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\bin\Debug\Odev_4.pdb
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\obj\Debug\Odev_4.exe
+C:\Users\Muhammet safa\Documents\SharpDevelop Projects\Odev_4\Odev_4\obj\Debug\Odev_4.pdb
